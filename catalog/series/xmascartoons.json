@@ -1,0 +1,16 @@
+{
+ "metas": [
+  {
+   "id": "xmascartoons_marathon",
+   "type": "series",
+   "name": "Cartoon Christmas Marathon",
+   "poster": "https://images.metahub.space/poster/small/tt0121955/img",
+   "background": "https://images.metahub.space/background/medium/tt0121955/img",
+   "description": "48 Christmas episodes from The Simpsons (seasons 1-13), Family Guy, South Park, Bob's Burgers and Smiling Friends, shuffled together.",
+   "genres": [
+    "Animation",
+    "Comedy"
+   ]
+  }
+ ]
+}

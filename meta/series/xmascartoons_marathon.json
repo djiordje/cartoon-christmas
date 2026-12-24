@@ -1,0 +1,448 @@
+{
+ "meta": {
+  "id": "xmascartoons_marathon",
+  "type": "series",
+  "name": "Cartoon Christmas Marathon",
+  "poster": "https://images.metahub.space/poster/small/tt0121955/img",
+  "background": "https://images.metahub.space/background/medium/tt0121955/img",
+  "description": "48 Christmas episodes from The Simpsons (seasons 1-13), Family Guy, South Park, Bob's Burgers and Smiling Friends, shuffled together.",
+  "genres": [
+   "Animation",
+   "Comedy"
+  ],
+  "videos": [
+   {
+    "id": "tt0182576:3:16",
+    "title": "Family Guy: A Very Special Family Guy Freakin' Christmas (S3E16)",
+    "season": 1,
+    "episode": 1,
+    "released": "2001-12-21T00:00:00.000Z",
+    "overview": "Family Guy, season 3 episode 16.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/3/16/w780.jpg"
+   },
+   {
+    "id": "tt1561755:3:9",
+    "title": "Bob's Burgers: Bob Rest Ye Merry Gentle-Mannequins (S3E9)",
+    "season": 1,
+    "episode": 2,
+    "released": "2012-12-16T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 3 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/3/9/w780.jpg"
+   },
+   {
+    "id": "tt0121955:1:9",
+    "title": "South Park: Mr. Hankey, the Christmas Poo (S1E9)",
+    "season": 1,
+    "episode": 3,
+    "released": "1997-12-17T00:00:00.000Z",
+    "overview": "South Park, season 1 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/1/9/w780.jpg"
+   },
+   {
+    "id": "tt0096697:1:1",
+    "title": "The Simpsons: Simpsons Roasting on an Open Fire (S1E1)",
+    "season": 1,
+    "episode": 4,
+    "released": "1989-12-17T00:00:00.000Z",
+    "overview": "The Simpsons, season 1 episode 1.",
+    "thumbnail": "https://episodes.metahub.space/tt0096697/1/1/w780.jpg"
+   },
+   {
+    "id": "tt0182576:9:7",
+    "title": "Family Guy: Road to the North Pole (S9E7)",
+    "season": 1,
+    "episode": 5,
+    "released": "2010-12-12T00:00:00.000Z",
+    "overview": "Family Guy, season 9 episode 7.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/9/7/w780.jpg"
+   },
+   {
+    "id": "tt1561755:4:8",
+    "title": "Bob's Burgers: Christmas in the Car (S4E8)",
+    "season": 1,
+    "episode": 6,
+    "released": "2013-12-15T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 4 episode 8.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/4/8/w780.jpg"
+   },
+   {
+    "id": "tt0121955:2:16",
+    "title": "South Park: Merry Christmas, Charlie Manson! (S2E16)",
+    "season": 1,
+    "episode": 7,
+    "released": "1998-12-09T00:00:00.000Z",
+    "overview": "South Park, season 2 episode 16.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/2/16/w780.jpg"
+   },
+   {
+    "id": "tt0182576:11:8",
+    "title": "Family Guy: Jesus, Mary and Joseph! (S11E8)",
+    "season": 1,
+    "episode": 8,
+    "released": "2012-12-23T00:00:00.000Z",
+    "overview": "Family Guy, season 11 episode 8.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/11/8/w780.jpg"
+   },
+   {
+    "id": "tt1561755:5:6",
+    "title": "Bob's Burgers: Father of the Bob (S5E6)",
+    "season": 1,
+    "episode": 9,
+    "released": "2014-12-07T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 5 episode 6.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/5/6/w780.jpg"
+   },
+   {
+    "id": "tt0121955:3:15",
+    "title": "South Park: Mr. Hankey's Christmas Classics (S3E15)",
+    "season": 1,
+    "episode": 10,
+    "released": "1999-12-01T00:00:00.000Z",
+    "overview": "South Park, season 3 episode 15.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/3/15/w780.jpg"
+   },
+   {
+    "id": "tt0096697:7:11",
+    "title": "The Simpsons: Marge Be Not Proud (S7E11)",
+    "season": 1,
+    "episode": 11,
+    "released": "1995-12-17T00:00:00.000Z",
+    "overview": "The Simpsons, season 7 episode 11.",
+    "thumbnail": "https://episodes.metahub.space/tt0096697/7/11/w780.jpg"
+   },
+   {
+    "id": "tt0182576:12:8",
+    "title": "Family Guy: Christmas Guy (S12E8)",
+    "season": 1,
+    "episode": 12,
+    "released": "2013-12-15T00:00:00.000Z",
+    "overview": "Family Guy, season 12 episode 8.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/12/8/w780.jpg"
+   },
+   {
+    "id": "tt1561755:6:5",
+    "title": "Bob's Burgers: Nice-Capades (S6E5)",
+    "season": 1,
+    "episode": 13,
+    "released": "2015-11-15T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 6 episode 5.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/6/5/w780.jpg"
+   },
+   {
+    "id": "tt12074628:1:8",
+    "title": "Smiling Friends: Charlie Dies and Doesn't Come Back (S1E8)",
+    "season": 1,
+    "episode": 14,
+    "released": "2022-01-10T00:00:00.000Z",
+    "overview": "Smiling Friends, season 1 episode 8.",
+    "thumbnail": "https://episodes.metahub.space/tt12074628/1/8/w780.jpg"
+   },
+   {
+    "id": "tt0121955:4:17",
+    "title": "South Park: A Very Crappy Christmas (S4E17)",
+    "season": 1,
+    "episode": 15,
+    "released": "2000-12-20T00:00:00.000Z",
+    "overview": "South Park, season 4 episode 17.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/4/17/w780.jpg"
+   },
+   {
+    "id": "tt0182576:13:6",
+    "title": "Family Guy: The 2000-Year-Old Virgin (S13E6)",
+    "season": 1,
+    "episode": 16,
+    "released": "2014-12-07T00:00:00.000Z",
+    "overview": "Family Guy, season 13 episode 6.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/13/6/w780.jpg"
+   },
+   {
+    "id": "tt1561755:7:7",
+    "title": "Bob's Burgers: The Last Gingerbread House on the Left (S7E7)",
+    "season": 1,
+    "episode": 17,
+    "released": "2016-11-27T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 7 episode 7.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/7/7/w780.jpg"
+   },
+   {
+    "id": "tt0182576:15:9",
+    "title": "Family Guy: How the Griffin Stole Christmas (S15E9)",
+    "season": 1,
+    "episode": 18,
+    "released": "2016-12-11T00:00:00.000Z",
+    "overview": "Family Guy, season 15 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/15/9/w780.jpg"
+   },
+   {
+    "id": "tt1561755:8:6",
+    "title": "Bob's Burgers: The Bleakening, Part 1 (S8E6)",
+    "season": 1,
+    "episode": 19,
+    "released": "2017-12-10T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 8 episode 6.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/8/6/w780.jpg"
+   },
+   {
+    "id": "tt1561755:8:7",
+    "title": "Bob's Burgers: The Bleakening, Part 2 (S8E7)",
+    "season": 1,
+    "episode": 20,
+    "released": "2017-12-10T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 8 episode 7.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/8/7/w780.jpg"
+   },
+   {
+    "id": "tt0121955:6:17",
+    "title": "South Park: Red Sleigh Down (S6E17)",
+    "season": 1,
+    "episode": 21,
+    "released": "2002-12-11T00:00:00.000Z",
+    "overview": "South Park, season 6 episode 17.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/6/17/w780.jpg"
+   },
+   {
+    "id": "tt0096697:9:10",
+    "title": "The Simpsons: Miracle on Evergreen Terrace (S9E10)",
+    "season": 1,
+    "episode": 22,
+    "released": "1997-12-21T00:00:00.000Z",
+    "overview": "The Simpsons, season 9 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt0096697/9/10/w780.jpg"
+   },
+   {
+    "id": "tt0182576:16:9",
+    "title": "Family Guy: Don't Be a Dickens at Christmas (S16E9)",
+    "season": 1,
+    "episode": 23,
+    "released": "2017-12-10T00:00:00.000Z",
+    "overview": "Family Guy, season 16 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/16/9/w780.jpg"
+   },
+   {
+    "id": "tt1561755:9:10",
+    "title": "Bob's Burgers: Better Off Sled (S9E10)",
+    "season": 1,
+    "episode": 24,
+    "released": "2018-12-09T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 9 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/9/10/w780.jpg"
+   },
+   {
+    "id": "tt0121955:7:15",
+    "title": "South Park: It's Christmas in Canada (S7E15)",
+    "season": 1,
+    "episode": 25,
+    "released": "2003-12-17T00:00:00.000Z",
+    "overview": "South Park, season 7 episode 15.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/7/15/w780.jpg"
+   },
+   {
+    "id": "tt0182576:18:9",
+    "title": "Family Guy: Christmas Is Coming (S18E9)",
+    "season": 1,
+    "episode": 26,
+    "released": "2019-12-15T00:00:00.000Z",
+    "overview": "Family Guy, season 18 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/18/9/w780.jpg"
+   },
+   {
+    "id": "tt1561755:10:10",
+    "title": "Bob's Burgers: Have Yourself a Maily Linda Christmas (S10E10)",
+    "season": 1,
+    "episode": 27,
+    "released": "2019-12-15T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 10 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/10/10/w780.jpg"
+   },
+   {
+    "id": "tt0096697:11:9",
+    "title": "The Simpsons: Grift of the Magi (S11E9)",
+    "season": 1,
+    "episode": 28,
+    "released": "1999-12-19T00:00:00.000Z",
+    "overview": "The Simpsons, season 11 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt0096697/11/9/w780.jpg"
+   },
+   {
+    "id": "tt0121955:8:14",
+    "title": "South Park: Woodland Critter Christmas (S8E14)",
+    "season": 1,
+    "episode": 29,
+    "released": "2004-12-15T00:00:00.000Z",
+    "overview": "South Park, season 8 episode 14.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/8/14/w780.jpg"
+   },
+   {
+    "id": "tt0182576:19:9",
+    "title": "Family Guy: The First No L (S19E9)",
+    "season": 1,
+    "episode": 30,
+    "released": "2020-12-13T00:00:00.000Z",
+    "overview": "Family Guy, season 19 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/19/9/w780.jpg"
+   },
+   {
+    "id": "tt1561755:11:10",
+    "title": "Bob's Burgers: Yachty or Nice (S11E10)",
+    "season": 1,
+    "episode": 31,
+    "released": "2020-12-13T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 11 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/11/10/w780.jpg"
+   },
+   {
+    "id": "tt0182576:20:10",
+    "title": "Family Guy: Christmas Crime (S20E10)",
+    "season": 1,
+    "episode": 32,
+    "released": "2021-12-19T00:00:00.000Z",
+    "overview": "Family Guy, season 20 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/20/10/w780.jpg"
+   },
+   {
+    "id": "tt1561755:12:10",
+    "title": "Bob's Burgers: Gene's Christmas Break (S12E10)",
+    "season": 1,
+    "episode": 33,
+    "released": "2021-12-19T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 12 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/12/10/w780.jpg"
+   },
+   {
+    "id": "tt0121955:18:10",
+    "title": "South Park: #HappyHolograms (S18E10)",
+    "season": 1,
+    "episode": 34,
+    "released": "2014-12-10T00:00:00.000Z",
+    "overview": "South Park, season 18 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/18/10/w780.jpg"
+   },
+   {
+    "id": "tt0096697:12:8",
+    "title": "The Simpsons: Skinner's Sense of Snow (S12E8)",
+    "season": 1,
+    "episode": 35,
+    "released": "2000-12-17T00:00:00.000Z",
+    "overview": "The Simpsons, season 12 episode 8.",
+    "thumbnail": "https://episodes.metahub.space/tt0096697/12/8/w780.jpg"
+   },
+   {
+    "id": "tt0182576:22:9",
+    "title": "Family Guy: The Return of the King (of Queens) (S22E9)",
+    "season": 1,
+    "episode": 36,
+    "released": "2023-12-17T00:00:00.000Z",
+    "overview": "Family Guy, season 22 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/22/9/w780.jpg"
+   },
+   {
+    "id": "tt1561755:13:10",
+    "title": "Bob's Burgers: The Plight Before Christmas (S13E10)",
+    "season": 1,
+    "episode": 37,
+    "released": "2022-12-11T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 13 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/13/10/w780.jpg"
+   },
+   {
+    "id": "tt12074628:2:8",
+    "title": "Smiling Friends: Pim Finally Turns Green (S2E8)",
+    "season": 1,
+    "episode": 38,
+    "released": "2024-06-24T00:00:00.000Z",
+    "overview": "Smiling Friends, season 2 episode 8.",
+    "thumbnail": "https://episodes.metahub.space/tt12074628/2/8/w780.jpg"
+   },
+   {
+    "id": "tt0121955:22:10",
+    "title": "South Park: Bike Parade (S22E10)",
+    "season": 1,
+    "episode": 39,
+    "released": "2018-12-12T00:00:00.000Z",
+    "overview": "South Park, season 22 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/22/10/w780.jpg"
+   },
+   {
+    "id": "tt0182576:0:61",
+    "title": "Family Guy: Gift of the White Guy (special)",
+    "season": 1,
+    "episode": 40,
+    "released": "2024-11-25T00:00:00.000Z",
+    "overview": "Family Guy, holiday special.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/0/61/w780.jpg"
+   },
+   {
+    "id": "tt1561755:14:10",
+    "title": "Bob's Burgers: The Nightmare 2 Days Before Christmas (S14E10)",
+    "season": 1,
+    "episode": 41,
+    "released": "2023-12-17T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 14 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/14/10/w780.jpg"
+   },
+   {
+    "id": "tt0121955:23:10",
+    "title": "South Park: Christmas Snow (S23E10)",
+    "season": 1,
+    "episode": 42,
+    "released": "2019-12-11T00:00:00.000Z",
+    "overview": "South Park, season 23 episode 10.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/23/10/w780.jpg"
+   },
+   {
+    "id": "tt0182576:0:63",
+    "title": "Family Guy: Disney's Hulu's Family Guy's Hallmark Channel's Lifetime's Unoriginal Holiday Movie (special)",
+    "season": 1,
+    "episode": 43,
+    "released": "2025-11-28T00:00:00.000Z",
+    "overview": "Family Guy, holiday special.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/0/63/w780.jpg"
+   },
+   {
+    "id": "tt1561755:15:9",
+    "title": "Bob's Burgers: Dog Christmas Day After Afternoon (S15E9)",
+    "season": 1,
+    "episode": 44,
+    "released": "2024-12-15T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 15 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/15/9/w780.jpg"
+   },
+   {
+    "id": "tt0096697:13:6",
+    "title": "The Simpsons: She of Little Faith (S13E6)",
+    "season": 1,
+    "episode": 45,
+    "released": "2001-12-16T00:00:00.000Z",
+    "overview": "The Simpsons, season 13 episode 6.",
+    "thumbnail": "https://episodes.metahub.space/tt0096697/13/6/w780.jpg"
+   },
+   {
+    "id": "tt0121955:28:5",
+    "title": "South Park: The Crap Out (S28E5)",
+    "season": 1,
+    "episode": 46,
+    "released": "2025-12-10T00:00:00.000Z",
+    "overview": "South Park, season 28 episode 5.",
+    "thumbnail": "https://episodes.metahub.space/tt0121955/28/5/w780.jpg"
+   },
+   {
+    "id": "tt0182576:0:65",
+    "title": "Family Guy: The Peter Clause (special)",
+    "season": 1,
+    "episode": 47,
+    "released": "2026-11-30T00:00:00.000Z",
+    "overview": "Family Guy, holiday special.",
+    "thumbnail": "https://episodes.metahub.space/tt0182576/0/65/w780.jpg"
+   },
+   {
+    "id": "tt1561755:16:9",
+    "title": "Bob's Burgers: It's a Stunterful Life (S16E9)",
+    "season": 1,
+    "episode": 48,
+    "released": "2025-12-14T00:00:00.000Z",
+    "overview": "Bob's Burgers, season 16 episode 9.",
+    "thumbnail": "https://episodes.metahub.space/tt1561755/16/9/w780.jpg"
+   }
+  ]
+ }
+}
