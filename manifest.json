@@ -1,6 +1,6 @@
 {
  "id": "community.cartoon-christmas-marathon",
- "version": "1.0.0",
+ "version": "1.0.1",
  "name": "Cartoon Christmas Marathon",
  "description": "One playlist of cartoon Christmas episodes. Provides the list only; streams come from your other add-ons.",
  "types": [
